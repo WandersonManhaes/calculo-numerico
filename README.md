@@ -6,7 +6,7 @@ Curso em 16 aulas, com uma publicação a cada dois dias, às 20h, alternando co
 
 | Aula | Assunto | Publicação |
 |---|---|---|
-| 1 | Erros e aritmética de ponto flutuante | prevista para 01/01/2027, 20h |
+| 1 | [Erros e aritmética de ponto flutuante](aula-01-erros-ponto-flutuante) | disponível |
 | 2 | Condicionamento e estabilidade | prevista para 03/01/2027, 20h |
 
 ## Parte 2 – Equações e sistemas lineares
